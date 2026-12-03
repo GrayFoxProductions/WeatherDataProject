@@ -35,7 +35,7 @@ WeatherDataProject
 6: Logging (the thing engineers use daily)  
 7: Config Files (your future best friend)  
 8: Pipeline Runner (mini Aiflow DAG)  
-Conclusion: Future dashboards + final thoughts
+
 
 
 ### Prerequisites
