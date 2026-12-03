@@ -4,7 +4,12 @@
     "base_url": "https://api.open-meteo.com/v1/forecast",
     "latitude": 47.6062,
     "longitude": -122.3321,
-    "hourly_parameters": "temperature_2m",
+    "hourly_parameters": [
+      "temperature_2m",
+      "precipitation",
+      "wind_speed_10m",
+      "wind_gusts_10m"
+    ],
     "timeout_seconds": 10
   },
   "paths": {
