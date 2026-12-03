@@ -1,8 +1,5 @@
 # Weather Data Project
-Open source data engineering project
-
-
-Building a complete Weather Data Pipeline.
+This is an open source data engineering project that uses a simple and clean data pipeline.  
 The project uses a Bronze → Silver → Gold architecture and includes:
 
 - API ingestion  
@@ -12,6 +9,21 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 - Logging  
 - Config files  
 - Full pipeline orchestration
+
+The folder on the local machine will be as follows:
+
+WeatherDataProject
+ ┣ config
+ ┣ src
+ ┣ logs
+ ┣ data
+ ┃ ┣ bronze
+ ┃ ┣ silver
+ ┃ ┗ gold
+ ┣ database
+ ┗ README.md
+
+
 
 ## Labs that are done: 
 
