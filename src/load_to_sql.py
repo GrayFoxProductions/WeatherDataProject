@@ -8,12 +8,14 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from config_loader import load_config
+from src.config_loader import load_config
 from src.logger import get_logger
 
 logger = get_logger(__name__)
 
 REQUIRED_COLS = ["timestamp", "temp", "city"]
+OPTIONAL_METRIC_COLS = ["precipitation", "wind_speed_10m", "wind_gusts_10m"]
+ALL_WEATHER_COLS = ["timestamp", "city", "temp", *OPTIONAL_METRIC_COLS]
 
 
 def resolve_project_path(path_value: str, base_dir: Path = PROJECT_ROOT) -> Path:
@@ -42,12 +44,26 @@ def create_connection(db_path: Path) -> sqlite3.Connection:
     return sqlite3.connect(db_path)
 
 
+def ensure_weather_columns(conn: sqlite3.Connection) -> None:
+    """Add any new metric columns to an existing weather table if absent."""
+    existing_cols = {
+        row[1] for row in conn.execute("PRAGMA table_info(weather);").fetchall()
+    }
+    for col in OPTIONAL_METRIC_COLS:
+        if col not in existing_cols:
+            logger.info("Adding column '%s' to existing 'weather' table.", col)
+            conn.execute(f"ALTER TABLE weather ADD COLUMN {col} REAL;")
+
+
 def create_table(conn: sqlite3.Connection) -> None:
     create_sql = """
     CREATE TABLE IF NOT EXISTS weather (
         timestamp TEXT NOT NULL,
-        temp REAL,
         city TEXT NOT NULL,
+        temp REAL,
+        precipitation REAL,
+        wind_speed_10m REAL,
+        wind_gusts_10m REAL,
         UNIQUE(timestamp, city)
     );
     """
@@ -65,6 +81,7 @@ def create_table(conn: sqlite3.Connection) -> None:
     """
     with conn:
         conn.execute(create_sql)
+        ensure_weather_columns(conn)
         conn.execute(dedup_existing_sql)
         conn.execute(unique_index_sql)
 
@@ -77,20 +94,41 @@ def upsert_csv_to_sql(conn: sqlite3.Connection, csv_path: Path) -> None:
     if missing:
         raise ValueError(f"Missing required columns in {csv_path}: {missing}")
 
+    for col in OPTIONAL_METRIC_COLS:
+        if col not in df.columns:
+            logger.warning("Optional column '%s' missing in %s; setting to None.", col, csv_path.name)
+            df[col] = None
+
     df = (
-        df[REQUIRED_COLS]
+        df[ALL_WEATHER_COLS]
         .dropna(subset=["timestamp", "city"])
         .drop_duplicates(subset=["timestamp", "city"], keep="last")
     )
     logger.debug("Sample rows:\n%s", df.head().to_string(index=False))
 
     upsert_sql = """
-    INSERT INTO weather (timestamp, temp, city)
-    SELECT timestamp, temp, city
+    INSERT INTO weather (
+        timestamp,
+        city,
+        temp,
+        precipitation,
+        wind_speed_10m,
+        wind_gusts_10m
+    )
+    SELECT
+        timestamp,
+        city,
+        temp,
+        precipitation,
+        wind_speed_10m,
+        wind_gusts_10m
     FROM _weather_stage
     WHERE timestamp IS NOT NULL AND city IS NOT NULL
     ON CONFLICT(timestamp, city) DO UPDATE SET
-        temp = excluded.temp;
+        temp = excluded.temp,
+        precipitation = excluded.precipitation,
+        wind_speed_10m = excluded.wind_speed_10m,
+        wind_gusts_10m = excluded.wind_gusts_10m;
     """
 
     with conn:
@@ -143,6 +181,25 @@ def run_data_quality_checks(conn: sqlite3.Connection) -> None:
             f"(timestamp={null_timestamp}, city={null_city}, temp={null_temp})."
         )
 
+    # 4. Informational null check on optional weather metrics
+    opt_nulls = cursor.execute(
+        """
+        SELECT
+            SUM(CASE WHEN precipitation IS NULL THEN 1 ELSE 0 END) AS null_precip,
+            SUM(CASE WHEN wind_speed_10m IS NULL THEN 1 ELSE 0 END) AS null_wind_speed,
+            SUM(CASE WHEN wind_gusts_10m IS NULL THEN 1 ELSE 0 END) AS null_wind_gusts
+        FROM weather;
+        """
+    ).fetchone()
+    null_precip, null_wind_speed, null_wind_gusts = [n or 0 for n in opt_nulls]
+    if null_precip > 0 or null_wind_speed > 0 or null_wind_gusts > 0:
+        logger.warning(
+            "Null counts in optional metric columns: precipitation=%d, wind_speed_10m=%d, wind_gusts_10m=%d",
+            null_precip,
+            null_wind_speed,
+            null_wind_gusts,
+        )
+
     logger.info(
         "Data quality checks passed: %d rows, 0 duplicate keys, 0 nulls in %s.",
         row_count,
@@ -154,7 +211,7 @@ def quick_check(conn: sqlite3.Connection) -> None:
     cursor = conn.cursor()
     rows = cursor.execute(
         """
-        SELECT timestamp, temp, city
+        SELECT timestamp, city, temp, precipitation, wind_speed_10m, wind_gusts_10m
         FROM weather
         ORDER BY timestamp DESC
         LIMIT 5;
