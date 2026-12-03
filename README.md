@@ -12,16 +12,16 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 
 The folder on the local machine will be as follows:
 
-WeatherDataProject
- ┣ config
- ┣ src
- ┣ logs
- ┣ data
- ┃ ┣ bronze
- ┃ ┣ silver
- ┃ ┗ gold
+WeatherDataProject  
+ ┣ config  
+ ┣ src  
+ ┣ logs  
+ ┣ data  
+  ┃ ┣ bronze  
+  ┃ ┣ silver
+  ┃ ┗ gold   
  ┣ database
- ┗ README.md
+┗ README.md
 
 
 
