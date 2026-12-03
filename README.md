@@ -11,7 +11,6 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 - SQL loading  
 - Logging  
 - Config files  
-- Scheduling  
 - Full pipeline orchestration
 
 ## Labs that are done: 
@@ -24,5 +23,4 @@ Lab 5: Loading Data into a SQL Database
 Lab 6: Logging (the thing engineers use daily)  
 Lab 7: Config Files (your future best friend)  
 Lab 8: Pipeline Runner (your first mini Aiflow DAG)  
-Lab 9: Scheduling Your Pipeline  
 Conclusion: Future dashboards + final thoughts
