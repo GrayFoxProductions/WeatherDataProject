@@ -20,7 +20,7 @@ WeatherDataProject
  ┃ ┣ bronze  
  ┃ ┣ silver  
  ┃ ┗ gold   
- ┣ database
+ ┣ database  
  ┗ README.md
 
 
