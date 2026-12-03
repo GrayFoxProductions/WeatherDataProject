@@ -18,7 +18,7 @@ WeatherDataProject
  ┣ logs  
  ┣ data  
  ┃ ┣ bronze  
- ┃ ┣ silver
+ ┃ ┣ silver  
  ┃ ┗ gold   
  ┣ database
  ┗ README.md
