@@ -14,6 +14,12 @@ from src.logger import get_logger
 
 logger = get_logger(__name__)
 
+OPTIONAL_HOURLY_FIELDS = {
+    "precipitation": "precipitation",
+    "wind_speed_10m": "wind_speed_10m",
+    "wind_gusts_10m": "wind_gusts_10m",
+}
+
 
 def resolve_project_path(path_value: str, base_dir: Path = PROJECT_ROOT) -> Path:
     """Resolve relative paths from config.json against the project root."""
@@ -46,12 +52,34 @@ def clean_weather_data(filepath: Path, city_name: str) -> pd.DataFrame:
     if not hourly or "time" not in hourly or "temperature_2m" not in hourly:
         raise ValueError("Missing 'hourly' data or required keys in JSON.")
 
-    df = pd.DataFrame({
-        "timestamp": hourly["time"],
+    timestamps = hourly["time"]
+    row_count = len(timestamps)
+
+    data = {
+        "timestamp": timestamps,
         "temp": hourly["temperature_2m"],
-    })
+    }
+
+    for source_key, target_col in OPTIONAL_HOURLY_FIELDS.items():
+        if source_key in hourly:
+            data[target_col] = hourly[source_key]
+        else:
+            logger.warning("Optional hourly key '%s' missing in %s; filling with nulls.", source_key, filepath.name)
+            data[target_col] = [None] * row_count
+
+    df = pd.DataFrame(data)
+    df["timestamp"] = pd.to_datetime(df["timestamp"])
     df["city"] = city_name
-    return df
+
+    ordered_cols = [
+        "timestamp",
+        "city",
+        "temp",
+        "precipitation",
+        "wind_speed_10m",
+        "wind_gusts_10m",
+    ]
+    return df[ordered_cols]
 
 
 def save_to_silver(df: pd.DataFrame, silver_folder: Path) -> Path:
