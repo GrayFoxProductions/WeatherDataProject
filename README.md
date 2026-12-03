@@ -39,9 +39,9 @@ Conclusion: Future dashboards + final thoughts
 
 
 ### Prerequisites
-* Install GIT for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
-* Install Requests library by executing in terminal "pip install requests" =  Allows HTTP requests and interacting with web APIs.
-* Install Pandas if needed by executing in terminal "pip install pandas".
-* Install SQLite =  Allows .db (database) file to be viewed.
-* Install Logger module in Python by executing in terminal "pip install logger" =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
-* 
+* Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
+* Install **Requests** library by executing in terminal *pip install requests* =  Allows HTTP requests and interacting with web APIs.
+* Install **Pandas** if needed by executing in terminal "pip install pandas".
+* Install **SQLite** =  Allows .db (database) file to be viewed.
+* Install **Logger** module in Python by executing in terminal "pip install logger" =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
+  
