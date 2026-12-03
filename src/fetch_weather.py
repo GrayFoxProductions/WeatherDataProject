@@ -25,11 +25,17 @@ def fetch_weather(config: dict, max_retries: int = 4, initial_delay: int = 2) ->
     weather_cfg = config.get("weather_api", {})
     city = config.get("city", "Unknown")
 
+    latitude = float(weather_cfg.get("latitude", 47.6062))
+    longitude = float(weather_cfg.get("longitude", -122.3321))
+
     url = weather_cfg.get("base_url", "https://api.open-meteo.com/v1/forecast")
     params = {
-        "latitude": weather_cfg.get("latitude", 47.6062),
-        "longitude": weather_cfg.get("longitude", -122.3321),
-        "hourly": weather_cfg.get("hourly_parameters", "temperature_2m"),
+        "latitude": latitude,
+        "longitude": longitude,
+        "hourly": weather_cfg.get(
+            "hourly_parameters",
+            ["temperature_2m", "precipitation", "wind_speed_10m", "wind_gusts_10m"],
+        ),
         "timezone": weather_cfg.get("timezone", "America/Los_Angeles"),
         "wind_speed_unit": weather_cfg.get("wind_speed_unit", "mph"),
         "temperature_unit": weather_cfg.get("temperature_unit", "fahrenheit"),
