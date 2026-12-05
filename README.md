@@ -32,8 +32,8 @@ WeatherDataProject
 3: Data Cleaning + Transformations  
 4: Converting *CSV* to Parquet  
 5: Loading Data into a SQL Database  
-6: Logging (the thing engineers use daily)  
-7: Config Files (your future best friend)  
+6: Logging 
+7: Config Files 
 8: Pipeline Runner (mini Aiflow DAG)  
 
 
