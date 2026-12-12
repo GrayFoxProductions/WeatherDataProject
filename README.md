@@ -45,3 +45,5 @@ WeatherDataProject
 * Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed & edited.
 * Install **Logger** module in Python by executing in terminal *pip install logger* =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
   
+### Executing the code
+1) 
