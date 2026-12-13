@@ -10,6 +10,20 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 - Config files  
 - Full pipeline orchestration
 
+
+
+
+## Steps that are done: 
+
+#### 1. Project Setup + Folder Structure
+##### Prerequisites
+* Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
+* Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
+* Install **Pandas** if needed by executing in terminal `pip install pandas`.
+* Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed & edited.
+* Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
+
+
 The folder on the local machine will be as follows:
 
 WeatherDataProject  
@@ -24,25 +38,15 @@ WeatherDataProject
  ┗ README.md
 
 
-
-## Steps that are done: 
-
-#### 1. Project Setup + Folder Structure  
-2: Calling the Weather API + Error Handling  
-3: Data Cleaning + Transformations  
-4: Converting *CSV* to Parquet  
-5: Loading Data into a SQL Database  
-6: Logging 
-7: Config Files 
-8: Pipeline Runner (mini Aiflow DAG)  
+#### 2. Calling the Weather API + Error Handling  
+#### 3. Data Cleaning + Transformations  
+#### 4. Converting *CSV* to Parquet  
+#### 5. Loading Data into a SQL Database  
+#### 6. Logging 
+#### 7. Config Files 
+#### 8. Pipeline Runner (mini Aiflow DAG)  
 
 
 
-### Prerequisites
-* Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
-* Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
-* Install **Pandas** if needed by executing in terminal `pip install pandas`.
-* Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed & edited.
-* Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
-  
+
 
