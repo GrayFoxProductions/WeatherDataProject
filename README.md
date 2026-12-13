@@ -50,6 +50,7 @@ WeatherDataProject
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
 </p>
+
 #### 6. Logging 
 #### 7. Config Files 
 #### 8. Pipeline Runner (mini Aiflow DAG)  
