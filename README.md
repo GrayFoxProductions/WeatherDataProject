@@ -10,7 +10,7 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 - Config files  
 - Full pipeline orchestration
 
-
+&emsp;&emsp;&emsp;&emsp;&emsp;![Temperature Schema Layout](schema.png)
 
 
 ## Steps that are done: 
