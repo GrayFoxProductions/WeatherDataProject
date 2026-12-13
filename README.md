@@ -12,7 +12,7 @@ The project uses a Bronze → Silver → Gold architecture and includes:
 
 
 
-*Figure 1. Temperature Table Schema Layout </p>*
+*Figure 1. Temperature Table Schema Layout </p>*  
 &emsp;&emsp;&emsp;&emsp;&emsp;![Temperature Schema Layout](schema.png)
 
 
