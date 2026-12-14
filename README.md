@@ -50,7 +50,7 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
 - Script also dynamically saves the *JSON* file dated
 - Contains modular functions `fetch_weather()` & `save_to_bronze()` which will be utilized for pipeline orchestration below
    
-:arrow_right:To execute this step, run `python src/fetch_weather.py` in command prompt.
+:arrow_right: To execute this step, run `python src/fetch_weather.py` in command prompt.
 #### 4. Data Cleaning + Transformations  
 The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
 
@@ -67,11 +67,11 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
 - Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
 
-In command prompt, run `python src/transform_weather.py` to execute this step.
+:arrow_right: In command prompt, run `python src/transform_weather.py` to execute this step.
 #### 5. Converting *CSV* to Parquet  
-a) In command prompt, run `python src/load_to_sql.py`.  
+:arrow_right: In command prompt, run `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
-a) In command prompt, run `to_parquet.py`.  
+:arrow_right: In command prompt, run `to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
@@ -80,7 +80,7 @@ a) In command prompt, run `to_parquet.py`.
 #### 7. Logging 
 #### 8. Config Files 
 #### 9. Pipeline Runner (mini DAG)  
-a) In command prompt, run `run_pipeline.py`.
+:arrow_right: In command prompt, run `run_pipeline.py`.
 
 ## Project Reference
 
