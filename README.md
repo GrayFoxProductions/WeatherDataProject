@@ -1,6 +1,5 @@
 # <p align="center">Weather Data Project</p>
-&emsp;This is an open source data engineering project that uses a simple and clean data pipeline. This weather pipeline will fetch a user defined location's weather, process it, store it as a file, and transform the data into a simple to read weather database.
-
+&emsp;This open-source data engineering project uses a clean pipeline to fetch weather data for a user-defined location, process and save it to a file, and transform it into an easy-to-query database.
 ## Data Source
 &emsp;The source of the weather data comes from [Open-Meteo.com's Web API](https://open-meteo.com).  It provides comprehensive data both historical and future forecasts using over 30 weather models including NOAA.  The benefit of this open sourced web API is that it allows for customizability and flexiblity in the specific data to be retrieved and included in the data model.  For example, more than 40 detailed hourly variables such as wind, precipitation, snow, etc can be included in the data to be retrieved from the API. 
 ## Pipeline Design
