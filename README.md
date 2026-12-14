@@ -1,4 +1,4 @@
-# Weather Data Project
+# <p align="center">Weather Data Project</p>
 This is an open source data engineering project that uses a simple and clean data pipeline. This weather pipeline will fetch a user defined location's weather, process it, store it as a file, and transform the data into a simple to read weather database.
 
 ## Data Source
@@ -11,7 +11,7 @@ The project uses a **Bronze** → **Silver** → **Gold** Medallion architecture
   <img src="schema1.png">
 </p>  
 
-## Pipeline Execution: 
+## Pipeline Execution
 **API ingestion** &rarr; **Data Cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config Files** &rarr; **Full Pipeline Orchestration**
 #### 1. Prerequisites
 * Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
