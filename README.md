@@ -6,12 +6,6 @@
 &emsp;The Weather Data Project uses a Medallion architecture consisting of three layers: **Bronze** → **Silver** → **Gold**.  The first Bronze layer is the initial raw ingestion of data from the source data's API resulting in a *JSON* file.  The second Silver layer results in the data being filtered, cleaned, and joined into a clean *CSV* table.  Finally, the Gold layer creates a business ready model for analytics optimized for dashboards and reporting.  The Gold layer output file will be a database *.db* file viewable on SQLite.        
 &emsp;The benefit of this pipeline design is the organized and segmented steps as a result of the compartmentalization.  As the data moves up the layer, it increases in quality, reliability, and structure.  Each layer allows for easier debugging as any potential errors can be islolated and pinpointed faster.  Addtionally, keeping the raw, untouched data in the Bronze layer separate from the cleaned Silver layer allows for easier troubleshooting since the issue can be isolated to one layer.  As a result, the data is cleaned and and validated step by step in an organized and structured manner.  The structured separate layers also provides flexibility and scalability as processing due to changes in data size can be adjusted per layer.
 
-
-<p align="center">
-  <em>Figure 1. Temperature Table Schema Layout</em><br>
-  <img src="schema1.png">
-</p>  
-
 ## Pipeline Execution
 **API ingestion** &rarr; **Data Cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config Files** &rarr; **Full Pipeline Orchestration**
 #### 1. Prerequisites
@@ -57,6 +51,13 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
    
 To execute this step, run `python src/fetch_weather.py` in command prompt.
 #### 4. Data Cleaning + Transformations  
+The second step;Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
+
+<p align="center">
+  <em>Figure 1. Temperature Table Schema Layout</em><br>
+  <img src="schema1.png">
+</p>  
+
 a) In command prompt, run `python src/transform_weather.py`.
 #### 5. Converting *CSV* to Parquet  
 a) In command prompt, run `python src/load_to_sql.py`.  
