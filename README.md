@@ -1,7 +1,6 @@
 # Weather Data Project
 This is an open source data engineering project that uses a simple and clean data pipeline.  
-The project uses a **Bronze** → **Silver** → **Gold** architecture and includes:
-
+The project uses a **Bronze** → **Silver** → **Gold** architecture.
 **API ingestion** &rarr; **Data cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config files** &rarr; **Full pipeline orchestration**
 
 ## Data Source
@@ -12,8 +11,7 @@ The project uses a **Bronze** → **Silver** → **Gold** architecture and inclu
 </p>
 
   
-## Steps that are done: 
-
+## Pipeline Execution: 
 #### 1. Prerequisites
 * Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
 * Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
