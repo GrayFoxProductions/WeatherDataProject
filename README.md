@@ -50,7 +50,7 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
 - Script also dynamically saves the *JSON* file dated
 - Contains modular functions `fetch_weather()` & `save_to_bronze()` which will be utilized for pipeline orchestration below
    
-To execute this step, run `python src/fetch_weather.py` in command prompt.
+:arrow_right:To execute this step, run `python src/fetch_weather.py` in command prompt.
 #### 4. Data Cleaning + Transformations  
 The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
 
