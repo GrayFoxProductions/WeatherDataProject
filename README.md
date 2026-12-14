@@ -35,12 +35,17 @@ WeatherDataProject
  &nbsp;&nbsp;&nbsp;┗ gold   
  ┗ database  
 
-
+#### Option 1: Use python script locally to easily create project folders
 a) First create the root project folder in the local machine; WeatherDataProject.  
 b) Place the file *setup_project.py* in that folder.  
 c) In command prompt, change directory to the project folder, then use that Python script to easily create the project folders by typing in command prompt `python setup_project.py`. 
 
+#### Option 2:  Clone WeatherDataProject folders & files from the Github repository
+a) In command prompt, type `git clone https://github.com/GrayFoxProductions/WeatherDataProject.git`
+
+
 #### 3. Calling the Weather API + Error Handling  
+a) In command prompt, 
 #### 4. Data Cleaning + Transformations  
 #### 5. Converting *CSV* to Parquet  
 #### 6. Loading Data into a SQL Database  
