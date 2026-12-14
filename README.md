@@ -58,6 +58,10 @@ The second step;Silver layer will transform the raw *JSON* data into a cleaned *
   <img src="schema1.png">
 </p>  
 
+<ins>Code content & function</ins>  
+- *JSON* Parsing = Reads UTF-8 JSON into a dictionary, validates required hourly keys (time and temperature_2m), maps optional hourly variables (falling back to None lists with warnings), converts timestamps via pd.to_datetime, attaches city, and enforces ordered_cols.
+
+
 a) In command prompt, run `python src/transform_weather.py`.
 #### 5. Converting *CSV* to Parquet  
 a) In command prompt, run `python src/load_to_sql.py`.  
