@@ -65,6 +65,7 @@ The second step;Silver layer will transform the raw *JSON* data into a cleaned *
 - Error handling = `ValueError` if data is missing or incorrect
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
 - Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
+
 In command prompt, run `python src/transform_weather.py`.
 #### 5. Converting *CSV* to Parquet  
 a) In command prompt, run `python src/load_to_sql.py`.  
