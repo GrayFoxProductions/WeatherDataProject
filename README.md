@@ -12,7 +12,7 @@ The project uses a **Bronze** → **Silver** → **Gold** Medallion architecture
 </p>  
 
 ## Pipeline Execution: 
-**API ingestion** &rarr; **Data cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config files** &rarr; **Full pipeline orchestration**
+**API ingestion** &rarr; **Data Cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config files** &rarr; **Full pipeline orchestration**
 #### 1. Prerequisites
 * Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
 * Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
