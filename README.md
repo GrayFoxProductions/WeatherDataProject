@@ -1,20 +1,15 @@
 # Weather Data Project
 This is an open source data engineering project that uses a simple and clean data pipeline.  
 
-
-
-
-
 ## Data Source
+
+## Pipeline Design
+The project uses a **Bronze** → **Silver** → **Gold** architecture.  
 
 <p align="center">
   <em>Figure 1. Temperature Table Schema Layout</em><br>
   <img src="schema1.png">
-</p>
-
-
-## Pipeline Design
-The project uses a **Bronze** → **Silver** → **Gold** architecture.  
+</p>  
 
 ## Pipeline Execution: 
 **API ingestion** &rarr; **Data cleaning** &rarr; **Parquet Output** &rarr; **SQL Loading** &rarr; **Logging** &rarr; **Config files** &rarr; **Full pipeline orchestration**
