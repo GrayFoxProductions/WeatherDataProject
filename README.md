@@ -59,8 +59,12 @@ The second step;Silver layer will transform the raw *JSON* data into a cleaned *
 </p>  
 
 <ins>Code content & function</ins>  
-- *JSON* Parsing = Reads UTF-8 JSON into a dictionary, validates required hourly keys (time and temperature_2m), maps optional hourly variables (falling back to None lists with warnings), converts timestamps via pd.to_datetime, attaches city, and enforces ordered_cols.
-- 
+- Lists & Dicts = Creating rows
+- *JSON* Parsing = Reads UTF-8 *JSON* into a dictionary, validates required hourly keys (time and temperature_2m), maps optional hourly variables (falling back to None lists with warnings), converts timestamps via pd.to_datetime, attaches city, and enforces ordered_cols.
+- Modular functions = `get_latest_bronze_file`, `clean_weather`, `save_to_silver`
+- Error handling = `ValueError` if data is missing or incorrect
+- File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
+- Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
 
 
 a) In command prompt, run `python src/transform_weather.py`.
