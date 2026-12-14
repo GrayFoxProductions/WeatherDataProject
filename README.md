@@ -51,7 +51,7 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
    
 To execute this step, run `python src/fetch_weather.py` in command prompt.
 #### 4. Data Cleaning + Transformations  
-The second step;Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
+The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
 
 <p align="center">
   <em>Figure 1. Temperature Table Schema Layout</em><br>
@@ -66,7 +66,7 @@ The second step;Silver layer will transform the raw *JSON* data into a cleaned *
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
 - Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
 
-In command prompt, run `python src/transform_weather.py`.
+<span style="color: darkblue;">In command prompt, run `python src/transform_weather.py`.</span>
 #### 5. Converting *CSV* to Parquet  
 a) In command prompt, run `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
