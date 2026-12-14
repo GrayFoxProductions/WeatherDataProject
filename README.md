@@ -66,7 +66,7 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
 - Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
 
-$\color{darkblue}{\text{In command prompt, run `python src/transform_weather.py`.}}$
+$\color{navy}{\text{In command prompt, run `python src/transform_weather.py`.}}$
 #### 5. Converting *CSV* to Parquet  
 a) In command prompt, run `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
