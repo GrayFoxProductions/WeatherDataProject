@@ -48,13 +48,13 @@ a) In command prompt, type `git clone https://github.com/GrayFoxProductions/Weat
 
 #### 3. Calling the Weather API + Error Handling  
 
-a) In command prompt, type `python src/fetch_weather.py`.
+a) In command prompt, run `python src/fetch_weather.py`.
 #### 4. Data Cleaning + Transformations  
-a) In command prompt, type `python src/transform_weather.py`.
+a) In command prompt, run `python src/transform_weather.py`.
 #### 5. Converting *CSV* to Parquet  
-a) In command prompt, type `python src/load_to_sql.py`.  
+a) In command prompt, run `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
-a) In command prompt, type `to_parquet.py`.  
+a) In command prompt, run `to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
@@ -63,7 +63,7 @@ a) In command prompt, type `to_parquet.py`.
 #### 7. Logging 
 #### 8. Config Files 
 #### 9. Pipeline Runner (mini DAG)  
-
+a) In command prompt, run `run_pipeline.py`.
 
 ## Project Reference
 
