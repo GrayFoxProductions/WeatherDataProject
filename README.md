@@ -53,7 +53,8 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
 - `try/except` = Catches any errors if any errors occur when connecting to the API
 - `response.json()` = For parsing *JSON*
 - Script also dynamically saves the *JSON* file dated
-- Contains modular functions `fetch_weather()` & `save_to_bronze()` which will be utilized for pipeline orchestration 
+- Contains modular functions `fetch_weather()` & `save_to_bronze()` which will be utilized for pipeline orchestration
+   
 a) In command prompt, run `python src/fetch_weather.py`.
 #### 4. Data Cleaning + Transformations  
 a) In command prompt, run `python src/transform_weather.py`.
