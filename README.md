@@ -50,8 +50,11 @@ a) In command prompt, type `git clone https://github.com/GrayFoxProductions/Weat
 
 a) In command prompt, type `python src/fetch_weather.py`.
 #### 4. Data Cleaning + Transformations  
+a) In command prompt, type `python src/transform_weather.py`.
 #### 5. Converting *CSV* to Parquet  
+a) In command prompt, type `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
+a) In command prompt, type `to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
