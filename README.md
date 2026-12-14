@@ -71,7 +71,7 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 #### 5. Converting *CSV* to Parquet  
 :arrow_forward: In command prompt, run `python src/load_to_sql.py`.  
 #### 6. Loading Data into a SQL Database  
-:arrow_forward: In command prompt, run `to_parquet.py`.  
+:arrow_forward: In command prompt, run `python src/to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
