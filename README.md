@@ -23,7 +23,7 @@
 
 #### 2. Project Setup + Folder Structure
 
-The folder on the local machine will be as follows:
+The core project folders on the local machine will be as follows:
 
 WeatherDataProject  
  ┣ config  
@@ -39,13 +39,15 @@ WeatherDataProject
 a) First create the root project folder in the local machine; WeatherDataProject.  
 b) Place the file *setup_project.py* in that folder.  
 c) In command prompt, change directory to the project folder, then use that Python script to easily create the project folders by typing `python setup_project.py`. 
+d) Manually download all the python script files in the *src* folder from the Github repository and place them in the *src* folder in the local machine.
 
 <ins>Option 2:  Clone WeatherDataProject folders & files from the Github repository</ins>  
 a) In command prompt, type `git clone https://github.com/GrayFoxProductions/WeatherDataProject.git`
 
 
 #### 3. Calling the Weather API + Error Handling  
-a) In command prompt, 
+
+a) In command prompt, type `python src/fetch_weather.py`.
 #### 4. Data Cleaning + Transformations  
 #### 5. Converting *CSV* to Parquet  
 #### 6. Loading Data into a SQL Database  
