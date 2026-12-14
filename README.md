@@ -1,5 +1,5 @@
 # Weather Data Project
-This is an open source data engineering project that uses a simple and clean data pipeline.  
+This is an open source data engineering project that uses a simple and clean data pipeline. This weather pipeline will fetch a user defined location's weather, process it, store it as a file, and transform the data into a simple to read weather database.
 
 ## Data Source
 
