@@ -2,6 +2,9 @@
 This is an open source data engineering project that uses a simple and clean data pipeline.  
 The project uses a **Bronze** → **Silver** → **Gold** architecture.  
 
+#### Medallion Architecture
+
+
 
 ## Data Source
 
