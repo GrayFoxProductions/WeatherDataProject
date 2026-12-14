@@ -5,7 +5,7 @@
 ## Pipeline Design
 &emsp;The Weather Data Project uses a Medallion architecture consisting of three layers: **Bronze** → **Silver** → **Gold**.  The first Bronze layer is the initial raw ingestion of data from the source data's API resulting in a *JSON* file.  The second Silver layer results in the data being filtered, cleaned, and joined into a clean *CSV* table.  Finally, the Gold layer creates a business ready model for analytics optimized for dashboards and reporting.  The Gold layer output file will be a database *.db* file viewable on SQLite.        
 &emsp;The benefit of this pipeline design is the organized and segmented steps as a result of the compartmentalization.  Each layer allows for easier debugging as the error can be islolated and pinpointed faster.  Addtionally, keeping the raw, untouched data in the Bronze layer separate from the cleaned Silver layer allows for easier troubleshooting since the issue can be isolated to one layer.  As a result, the data is cleaned and and validated step by step in an organized and structured manner.  The structured separate layers also provides flexibility and scalability as processing and data size can be adjusted per layer.
-The first Bronze layer is the initial raw ingestion of data from the source data's API resulting in a *JSON* file.
+
 
 <p align="center">
   <em>Figure 1. Temperature Table Schema Layout</em><br>
