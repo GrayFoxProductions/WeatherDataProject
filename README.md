@@ -19,14 +19,14 @@ The project uses a Bronze → Silver → Gold architecture and includes:
   
 ## Steps that are done: 
 
-#### 1. Project Setup + Folder Structure
-##### Prerequisites
+#### 1. Prerequisites
 * Install **GIT** for Windows = Allows connection with Github repos and its contents to fetch and retrieve files.
 * Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
 * Install **Pandas** if needed by executing in terminal `pip install pandas`.
 * Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed & edited.
 * Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
 
+#### 2. Project Setup + Folder Structure
 
 The folder on the local machine will be as follows:
 
@@ -42,18 +42,18 @@ WeatherDataProject
  ┗ README.md
 
 
-#### 2. Calling the Weather API + Error Handling  
-#### 3. Data Cleaning + Transformations  
-#### 4. Converting *CSV* to Parquet  
-#### 5. Loading Data into a SQL Database  
+#### 3. Calling the Weather API + Error Handling  
+#### 4. Data Cleaning + Transformations  
+#### 5. Converting *CSV* to Parquet  
+#### 6. Loading Data into a SQL Database  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
 </p>
 
-#### 6. Logging 
-#### 7. Config Files 
-#### 8. Pipeline Runner (mini Aiflow DAG)  
+#### 7. Logging 
+#### 8. Config Files 
+#### 9. Pipeline Runner (mini Aiflow DAG)  
 
 
 
