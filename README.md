@@ -4,7 +4,7 @@ This is an open source data engineering project that uses a simple and clean dat
 ## Data Source
 
 ## Pipeline Design
-The project uses a **Bronze** → **Silver** → **Gold** architecture.  
+The project uses a **Bronze** → **Silver** → **Gold** Medallion architecture.  
 
 <p align="center">
   <em>Figure 1. Temperature Table Schema Layout</em><br>
