@@ -47,7 +47,7 @@ WeatherDataProject
 
 #### 7. Logging 
 #### 8. Config Files 
-#### 9. Pipeline Runner (mini Aiflow DAG)  
+#### 9. Pipeline Runner (mini DAG)  
 
 
 ## Project Reference
