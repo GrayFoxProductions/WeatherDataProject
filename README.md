@@ -49,10 +49,9 @@ a) In command prompt, type `git clone https://github.com/GrayFoxProductions/Weat
 #### 3. Calling the Weather API + Error Handling  
 First step in the Bronze layer is to extract raw data from the source API.  The script *fetch_weather.py* will connect to the API, handle any errors, parse *JSON*, and save the raw *JSON* file to the Bronze folder.  
 <ins>Code content & function</ins>
-- fsdaf
-- fdasf
-- asdf
-- 
+- `requests.get()` = Python method for calling API's
+- `try/except` = Catches any errors if any errors occur when connecting to the API
+- 'response.json()` = For parsing JSON
 a) In command prompt, run `python src/fetch_weather.py`.
 #### 4. Data Cleaning + Transformations  
 a) In command prompt, run `python src/transform_weather.py`.
