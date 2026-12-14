@@ -2,7 +2,7 @@
 This is an open source data engineering project that uses a simple and clean data pipeline. This weather pipeline will fetch a user defined location's weather, process it, store it as a file, and transform the data into a simple to read weather database.
 
 ## Data Source
-The source of the weather data comes from [Open-Meteo.com's Web API](https://open-meteo.com).  It provides a comprehensive data both historical and future forecasts using over 30 weather models including NOAA.  The benefit of this open sourced web API is that it allows for customizability and flexiblity in the specific data to be retrieved and included in the data model.  For example, more than 40 detailed hourly variables such as wind, precipitation, snow, etc can be included in the data to be retrieved from the API. 
+The source of the weather data comes from [Open-Meteo.com's Web API](https://open-meteo.com).  It provides comprehensive data both historical and future forecasts using over 30 weather models including NOAA.  The benefit of this open sourced web API is that it allows for customizability and flexiblity in the specific data to be retrieved and included in the data model.  For example, more than 40 detailed hourly variables such as wind, precipitation, snow, etc can be included in the data to be retrieved from the API. 
 ## Pipeline Design
 The project uses a **Bronze** → **Silver** → **Gold** Medallion architecture.  
 
