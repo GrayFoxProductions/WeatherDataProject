@@ -36,6 +36,7 @@ WeatherDataProject
  ┣ database  
  ┗ README.md
 
+First create the root project folder in the local machine; WeatherDataProject.  In terminal, change directory to WeatherDataProject and place the file *setup_project.py* in that folder. Then use that Python script to easily create the project folders by typing in command prompt `python setup_project.py`. 
 
 #### 3. Calling the Weather API + Error Handling  
 #### 4. Data Cleaning + Transformations  
