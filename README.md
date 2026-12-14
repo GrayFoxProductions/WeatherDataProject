@@ -35,7 +35,7 @@ WeatherDataProject
  &nbsp;&nbsp;&nbsp;┗ gold   
  ┗ database  
 
-<u>Option 1: Use python script locally to easily create project folders</u>
+<ins>Option 1: Use python script locally to easily create project folders</ins>  
 a) First create the root project folder in the local machine; WeatherDataProject.  
 b) Place the file *setup_project.py* in that folder.  
 c) In command prompt, change directory to the project folder, then use that Python script to easily create the project folders by typing in command prompt `python setup_project.py`. 
