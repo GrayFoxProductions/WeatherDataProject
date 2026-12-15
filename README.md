@@ -53,7 +53,7 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
   <img src="schema1.png">
 </p>  
 
-<ins>Code content & function</ins>  
+#### <ins>Code content & function</ins>  
 - Lists & Dicts = Creating rows
 - *JSON* Parsing = Loads UTF-8 *JSON*, validates required hourly fields (time, temperature_2m), maps optional fields (defaulting to None with warnings), parses timestamps, adds city, and orders columns (ordered_cols).
 - Modular functions = `get_latest_bronze_file`, `clean_weather`, `save_to_silver`
