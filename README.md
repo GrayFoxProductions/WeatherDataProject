@@ -64,6 +64,8 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 In command prompt, run `python src/transform_weather.py` to execute this step.
 ### 5. Gold: Converting *CSV* to Parquet  
 The third layer; Gold, results in the data becoming efficient, compressed, columnar, analytics-ready, and compatible to big data systems (PySpark, etc).  In this step, `to_parquet.py` script will convert the *CSV* file into *Parquet* format and save it into the Gold folder.  
+#### <ins>Code content & function</ins>  
+- To *Parquet* = `to_parquet` to convert *CSV* to *Parquet*
   
 In command prompt, run `python src/load_to_sql.py`.  
 ### 6. Loading Data into a SQL Database  
