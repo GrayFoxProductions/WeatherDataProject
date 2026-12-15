@@ -79,9 +79,13 @@ The third layer; Gold, results in the data becoming efficient, compressed, colum
 :arrow_forward: In command prompt, run `python src/run_pipeline.py`.
 
 ## Relevant Files
-A) Test
-B) sfse
-C) sfasfe
+    A. etl.py = PySpark script executing the ETL process; reads data from S3, transforms data using Spark, &
+            writes them back to S3
+    B. etl_functions.py = Module containing table creating functions used by etl.py
+    C.
+    D.
+    E.
+    F.
 ## Project Reference
 
 
