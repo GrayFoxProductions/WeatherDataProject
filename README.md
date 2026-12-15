@@ -16,6 +16,7 @@
 * Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed and run queries.
 * Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
 
+  
 #### 2. Project Setup + Folder Structure
 
 The core project folders on the local machine will be as follows:
@@ -30,7 +31,7 @@ WeatherDataProject
  &nbsp;&nbsp;&nbsp;┗ gold   
  ┗ database  
 
-:arrow_forward: In command prompt, type `git clone https://github.com/GrayFoxProductions/WeatherDataProject.git` to clone WeatherDataProject folders & files from the Github repository
+:arrow_forward: In command prompt, type `git clone https://github.com/GrayFoxProductions/WeatherDataProject.git` to clone WeatherDataProject folders & files from the Github repository  
 
 
 #### 3. Bronze: Calling the Weather API + Error Handling  
