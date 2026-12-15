@@ -54,7 +54,7 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 
 <ins>Code content & function</ins>  
 - Lists & Dicts = Creating rows
-- *JSON* Parsing = Reads UTF-8 *JSON* into a dictionary, validates required hourly keys (time and temperature_2m), maps optional hourly variables (falling back to None lists with warnings), converts timestamps via pd.to_datetime, attaches city, and enforces ordered_cols.
+- *JSON* Parsing = Loads UTF-8 *JSON*, validates required hourly fields (time, temperature_2m), maps optional fields (defaulting to None with warnings), parses timestamps, adds city, and orders columns (ordered_cols).
 - Modular functions = `get_latest_bronze_file`, `clean_weather`, `save_to_silver`
 - Error handling = `ValueError` if data is missing or incorrect
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
