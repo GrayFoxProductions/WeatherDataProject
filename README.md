@@ -61,11 +61,11 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 - File handling = reading *JSON*&rarr;writing *CSV* `to_csv`
 - Paths & folders = `pathlib.Path` & `mkdir` creates Silver folder if it doesn't exist
 
-:arrow_forward: In command prompt, run `python src/transform_weather.py` to execute this step.
+In command prompt, run `python src/transform_weather.py` to execute this step.
 ### 5. Gold: Converting *CSV* to Parquet  
 The third layer; Gold, results in the data becoming efficient, compressed, columnar, analytics-ready, and compatible to big data systems (PySpark, etc).  In this step, `to_parquet.py` script will convert the *CSV* file into *Parquet* format and save it into the Gold folder.  
   
-:arrow_forward: In command prompt, run `python src/load_to_sql.py`.  
+In command prompt, run `python src/load_to_sql.py`.  
 ### 6. Loading Data into a SQL Database  
 :arrow_forward: In command prompt, run `python src/to_parquet.py`.  
 <p align="center">
@@ -76,7 +76,7 @@ The third layer; Gold, results in the data becoming efficient, compressed, colum
 ### 7. Logging 
 ### 8. Config Files 
 ### 9. Pipeline Runner (mini DAG)  
-:arrow_forward: In command prompt, run `python src/run_pipeline.py`.
+In command prompt, run `python src/run_pipeline.py`.
 
 ## Relevant Files
     A. etl.py = PySpark script executing the ETL process; reads data from S3, transforms data using Spark, &
