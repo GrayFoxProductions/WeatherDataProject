@@ -67,7 +67,7 @@ The third layer; Gold, results in the data becoming efficient, compressed, colum
   
 In command prompt, run `python src/load_to_sql.py`.  
 ### 6. Loading Data into a SQL Database  
-:arrow_forward: In command prompt, run `python src/to_parquet.py`.  
+In command prompt, run `python src/to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
