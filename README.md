@@ -16,8 +16,7 @@
 * Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed and run queries.
 * Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
 <br>
-<br>
- #### 2. Project Setup + Folder Structure
+#### 2. Project Setup + Folder Structure
 
 The core project folders on the local machine will be as follows:
 
