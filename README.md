@@ -33,7 +33,7 @@ WeatherDataProject
 :arrow_forward: In command prompt, type `git clone https://github.com/GrayFoxProductions/WeatherDataProject.git` to clone WeatherDataProject folders & files from the Github repository
 
 
-#### 3. Calling the Weather API + Error Handling  
+#### 3. Bronze: Calling the Weather API + Error Handling  
 First step in the Bronze layer is to extract raw data from the source API.  The script *fetch_weather.py* will connect to the API, handle any errors, parse *JSON*, and save the raw *JSON* file to the Bronze folder.  
 
 <ins>Code content & function</ins>
@@ -44,7 +44,7 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
 - Contains modular functions `fetch_weather()` & `save_to_bronze()` which will be utilized for pipeline orchestration below
    
 :arrow_forward: To execute this step, run `python src/fetch_weather.py` in command prompt.
-#### 4. Data Cleaning + Transformations  
+#### 4. Silver: Data Cleaning + Transformations  
 The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
 
 <p align="center">
@@ -63,7 +63,7 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 :arrow_forward: In command prompt, run `python src/transform_weather.py` to execute this step.
 #### 5. Converting *CSV* to Parquet  
 :arrow_forward: In command prompt, run `python src/load_to_sql.py`.  
-#### 6. Loading Data into a SQL Database  
+#### 6. Gold: Loading Data into a SQL Database  
 :arrow_forward: In command prompt, run `python src/to_parquet.py`.  
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
