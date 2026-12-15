@@ -87,5 +87,5 @@ The third layer; Gold, results in the data becoming efficient, compressed, colum
     E.
     F.
 ## Project Reference  
-This project was inspired, guided, and referred to by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
+This project was inspired and guided to by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
 
