@@ -74,6 +74,7 @@ In command prompt, run `python src/load_to_sql.py`.
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
 </p>  
+
 In command prompt, run `python src/to_parquet.py`.  
 
 ### 7. Logging 
