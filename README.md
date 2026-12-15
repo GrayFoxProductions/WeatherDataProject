@@ -13,7 +13,7 @@
 * Install **Requests** library by executing in terminal `pip install requests` =  Allows HTTP requests and interacting with web APIs.
 * Install **Pandas** if needed by executing in terminal `pip install pandas`.
 * Install **PyArrow** library by executing in terminal `pip install pyarrow` = Used for reading, writing various file formats (*CSV*, *JSON*, *Parquet*)
-* Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed & edited.
+* Install **SQLite** for Windows =  Allows *.db* (database) file to be viewed and run queries.
 * Install **Logger** module in Python by executing in terminal `pip install logger` =  Allows to track events, diagnose errors, and monitor application behavior while a program runs. It serves as a structured, production-ready replacement for basic print() statements.
 
 #### 2. Project Setup + Folder Structure
