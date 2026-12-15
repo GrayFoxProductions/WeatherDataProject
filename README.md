@@ -69,7 +69,7 @@ The third layer; Gold, results in the data becoming efficient, compressed, colum
   
 In command prompt, run `python src/load_to_sql.py`.  
 ### 6. Loading Data into a SQL Database  
-
+Now that the data has reached the Gold layer as a compressed *Parquet* file, `to_parquet.py` script will now create a weather table and insert the data.  The end result will be a *.db* file saved in the database folder.  Queries can be ran by opening the *.db* file in **SQLite**.
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
