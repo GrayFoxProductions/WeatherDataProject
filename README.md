@@ -106,6 +106,8 @@ Each of the three pipeline scripts will include its own logger function and save
 
 
 
+${\color{red}Red\ text}$
+${\color{blue}\text{Blue text with normal spaces and font}}$
 
 
 
