@@ -96,7 +96,7 @@ In the Bronze layer step, `fetch_weather.py` logs will record:
 In the Silver layer step, `transform_weather.py` logs will record:  
 &emsp;&emsp;◦ Which and where the error occurred during the cleaning steps will be logged  
 
-In the Gold layer step (Creating a *.db* file and Loading to SQLite), `load_to_sql.py` logs will record:  
+In the Gold layer step (Creating a *.db* file and loading to SQLite), `load_to_sql.py` logs will record:  
 &emsp;&emsp;◦ Which *CSV* file was loaded for accuracy  
 &emsp;&emsp;◦ How many rows were inserted  
 &emsp;&emsp;◦ Total row count in the *.db* file  
