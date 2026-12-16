@@ -1,0 +1,179 @@
+2026-12-13 03:41:00,130 - config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:41:00,131 - config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:41:00,131 - __main__ - INFO - Full pipeline run started
+2026-12-13 03:41:00,131 - __main__ - INFO - Starting step: Fetch Weather into Bronze
+2026-12-13 03:41:00,469 - __main__ - INFO - Starting weather ingestion pipeline...
+2026-12-13 03:41:00,469 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:41:00,469 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:41:00,469 - __main__ - INFO - Fetching weather data for Seattle (Attempt 1/4)...
+2026-12-13 03:41:00,569 - __main__ - INFO - Raw weather saved successfully to data/bronze\2026-12-13.json
+2026-12-13 03:41:00,588 - __main__ - INFO - Step succeeded: Fetch Weather into Bronze
+2026-12-13 03:41:00,588 - __main__ - INFO - Starting step: Transform Bronze Silver
+2026-12-13 03:41:02,083 - __main__ - INFO - Loading configuration and latest bronze file...
+2026-12-13 03:41:02,083 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:41:02,083 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:41:02,085 - __main__ - INFO - Using bronze file: C:\Users\leesu\WeatherDataProject\data\bronze\2026-12-13.json
+2026-12-13 03:41:02,085 - __main__ - INFO - Transforming weather data for Seattle with Pandas...
+2026-12-13 03:41:02,100 - __main__ - INFO - Total rows processed: 168
+2026-12-13 03:41:02,100 - __main__ - INFO - Saving to silver layer as CSV...
+2026-12-13 03:41:02,103 - __main__ - INFO - Cleaned data saved to C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv
+2026-12-13 03:41:02,103 - __main__ - INFO - Silver layer updated successfully.
+2026-12-13 03:41:02,146 - __main__ - INFO - Step succeeded: Transform Bronze Silver
+2026-12-13 03:41:02,146 - __main__ - INFO - Starting step: Convert Silver Parquet Gold
+2026-12-13 03:41:02,643 - __main__ - INFO - Step succeeded: Convert Silver Parquet Gold
+2026-12-13 03:41:02,643 - __main__ - INFO - Starting step: Load Silver into SQLite
+2026-12-13 03:41:02,956 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:41:02,956 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:41:02,956 - __main__ - INFO - Connecting to SQLite database at C:\Users\leesu\WeatherDataProject\database\weather.db...
+2026-12-13 03:41:02,966 - __main__ - INFO - Loading data from C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv into SQLite...
+2026-12-13 03:41:02,969 - __main__ - WARNING - Optional column 'wind_speed_10m' missing in clean_2026-12-13.csv; setting to None.
+2026-12-13 03:41:02,970 - __main__ - WARNING - Optional column 'wind_gusts_10m' missing in clean_2026-12-13.csv; setting to None.
+2026-12-13 03:41:02,983 - __main__ - INFO - Upserted 168 unique rows into 'weather' table.
+2026-12-13 03:41:02,983 - __main__ - WARNING - Null counts in optional metric columns: precipitation=0, wind_speed_10m=168, wind_gusts_10m=168
+2026-12-13 03:41:02,983 - __main__ - INFO - Data quality checks passed: 168 rows, 0 duplicate keys, 0 nulls in ['timestamp', 'temp', 'city'].
+2026-12-13 03:41:02,983 - __main__ - INFO - Last 5 records:
+2026-12-13 03:41:02,983 - __main__ - INFO - ('2026-12-19 23:00:00', 'Seattle', 40.7, 0.0, None, None)
+2026-12-13 03:41:02,983 - __main__ - INFO - ('2026-12-19 22:00:00', 'Seattle', 41.5, 0.0, None, None)
+2026-12-13 03:41:02,983 - __main__ - INFO - ('2026-12-19 21:00:00', 'Seattle', 42.4, 0.0, None, None)
+2026-12-13 03:41:02,983 - __main__ - INFO - ('2026-12-19 20:00:00', 'Seattle', 43.3, 0.0, None, None)
+2026-12-13 03:41:02,983 - __main__ - INFO - ('2026-12-19 19:00:00', 'Seattle', 44.3, 0.016, None, None)
+2026-12-13 03:41:02,983 - __main__ - INFO - SQLite connection closed.
+2026-12-13 03:41:03,027 - __main__ - INFO - Step succeeded: Load Silver into SQLite
+2026-12-13 03:41:03,027 - __main__ - INFO - Pipeline finished successfully in 2.895573 seconds
+2026-12-13 03:46:09,217 - config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:46:09,218 - config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:46:09,218 - __main__ - INFO - Full pipeline run started
+2026-12-13 03:46:09,218 - __main__ - INFO - Starting step: Fetch Weather into Bronze
+2026-12-13 03:46:09,332 - __main__ - INFO - Starting weather ingestion pipeline...
+2026-12-13 03:46:09,333 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:46:09,333 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:46:09,333 - __main__ - INFO - Fetching weather data for Seattle (Attempt 1/4)...
+2026-12-13 03:46:09,436 - __main__ - INFO - Raw weather saved successfully to data/bronze\2026-12-13.json
+2026-12-13 03:46:09,456 - __main__ - INFO - Step succeeded: Fetch Weather into Bronze
+2026-12-13 03:46:09,456 - __main__ - INFO - Starting step: Transform Bronze Silver
+2026-12-13 03:46:09,761 - __main__ - INFO - Loading configuration and latest bronze file...
+2026-12-13 03:46:09,761 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:46:09,762 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:46:09,762 - __main__ - INFO - Using bronze file: C:\Users\leesu\WeatherDataProject\data\bronze\2026-12-13.json
+2026-12-13 03:46:09,762 - __main__ - INFO - Transforming weather data for Seattle with Pandas...
+2026-12-13 03:46:09,767 - __main__ - INFO - Total rows processed: 168
+2026-12-13 03:46:09,767 - __main__ - INFO - Saving to silver layer as CSV...
+2026-12-13 03:46:09,768 - __main__ - INFO - Cleaned data saved to C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv
+2026-12-13 03:46:09,768 - __main__ - INFO - Silver layer updated successfully.
+2026-12-13 03:46:09,814 - __main__ - INFO - Step succeeded: Transform Bronze Silver
+2026-12-13 03:46:09,814 - __main__ - INFO - Starting step: Convert Silver Parquet Gold
+2026-12-13 03:46:10,165 - __main__ - INFO - Step succeeded: Convert Silver Parquet Gold
+2026-12-13 03:46:10,165 - __main__ - INFO - Starting step: Load Silver into SQLite
+2026-12-13 03:46:10,470 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 03:46:10,470 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 03:46:10,470 - __main__ - INFO - Connecting to SQLite database at C:\Users\leesu\WeatherDataProject\database\weather.db...
+2026-12-13 03:46:10,475 - __main__ - INFO - Loading data from C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv into SQLite...
+2026-12-13 03:46:10,487 - __main__ - INFO - Upserted 168 unique rows into 'weather' table.
+2026-12-13 03:46:10,488 - __main__ - ERROR - Pipeline failed during SQL load.
+Traceback (most recent call last):
+  File "C:\Users\leesu\WeatherDataProject\src\load_to_sql.py", line 237, in main
+    run_data_quality_checks(conn)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\leesu\WeatherDataProject\src\load_to_sql.py", line 185, in run_data_quality_checks
+    opt_nulls = cursor.execute(
+                ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<5 lines>...
+        """
+        ^^^
+    ).fetchone()
+    ^
+sqlite3.OperationalError: no such column: wind_speed_10m
+2026-12-13 03:46:10,503 - __main__ - INFO - SQLite connection closed.
+2026-12-13 03:46:10,548 - __main__ - ERROR - Step failed (Load Silver into SQLite): return code 1
+2026-12-13 03:46:10,548 - __main__ - WARNING - Aborting pipeline due to failure in step: Load Silver into SQLite
+2026-12-13 03:46:10,548 - __main__ - ERROR - Pipeline ended with errors after 1.330557 seconds
+2026-12-13 04:04:06,052 - config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:04:06,052 - config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:04:06,052 - __main__ - INFO - Full pipeline run started
+2026-12-13 04:04:06,053 - __main__ - INFO - Starting step: Fetch Weather into Bronze
+2026-12-13 04:04:06,169 - __main__ - INFO - Starting weather ingestion pipeline...
+2026-12-13 04:04:06,169 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:04:06,169 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:04:06,169 - __main__ - INFO - Fetching weather data for Seattle (Attempt 1/4)...
+2026-12-13 04:04:06,266 - __main__ - INFO - Raw weather saved successfully to data/bronze\2026-12-13.json
+2026-12-13 04:04:06,285 - __main__ - INFO - Step succeeded: Fetch Weather into Bronze
+2026-12-13 04:04:06,286 - __main__ - INFO - Starting step: Transform Bronze Silver
+2026-12-13 04:04:06,591 - __main__ - INFO - Loading configuration and latest bronze file...
+2026-12-13 04:04:06,591 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:04:06,591 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:04:06,592 - __main__ - INFO - Using bronze file: C:\Users\leesu\WeatherDataProject\data\bronze\2026-12-13.json
+2026-12-13 04:04:06,592 - __main__ - INFO - Transforming weather data for Seattle with Pandas...
+2026-12-13 04:04:06,596 - __main__ - INFO - Total rows processed: 168
+2026-12-13 04:04:06,596 - __main__ - INFO - Saving to silver layer as CSV...
+2026-12-13 04:04:06,598 - __main__ - INFO - Cleaned data saved to C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv
+2026-12-13 04:04:06,598 - __main__ - INFO - Silver layer updated successfully.
+2026-12-13 04:04:06,644 - __main__ - INFO - Step succeeded: Transform Bronze Silver
+2026-12-13 04:04:06,644 - __main__ - INFO - Starting step: Convert Silver Parquet Gold
+2026-12-13 04:04:06,990 - __main__ - INFO - Step succeeded: Convert Silver Parquet Gold
+2026-12-13 04:04:06,990 - __main__ - INFO - Starting step: Load Silver into SQLite
+2026-12-13 04:04:07,295 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:04:07,295 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:04:07,295 - __main__ - INFO - Connecting to SQLite database at C:\Users\leesu\WeatherDataProject\database\weather.db...
+2026-12-13 04:04:07,300 - __main__ - INFO - Loading data from C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv into SQLite...
+2026-12-13 04:04:07,312 - __main__ - INFO - Upserted 168 unique rows into 'weather' table.
+2026-12-13 04:04:07,313 - __main__ - ERROR - Pipeline failed during SQL load.
+Traceback (most recent call last):
+  File "C:\Users\leesu\WeatherDataProject\src\load_to_sql.py", line 237, in main
+    run_data_quality_checks(conn)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\leesu\WeatherDataProject\src\load_to_sql.py", line 185, in run_data_quality_checks
+    opt_nulls = cursor.execute(
+                ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<5 lines>...
+        """
+        ^^^
+    ).fetchone()
+    ^
+sqlite3.OperationalError: no such column: wind_speed_10m
+2026-12-13 04:04:07,327 - __main__ - INFO - SQLite connection closed.
+2026-12-13 04:04:07,373 - __main__ - ERROR - Step failed (Load Silver into SQLite): return code 1
+2026-12-13 04:04:07,374 - __main__ - WARNING - Aborting pipeline due to failure in step: Load Silver into SQLite
+2026-12-13 04:04:07,374 - __main__ - ERROR - Pipeline ended with errors after 1.321003 seconds
+2026-12-13 04:10:53,388 - config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:10:53,388 - config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:10:53,388 - __main__ - INFO - Full pipeline run started
+2026-12-13 04:10:53,389 - __main__ - INFO - Starting step: Fetch Weather into Bronze
+2026-12-13 04:10:53,502 - __main__ - INFO - Starting weather ingestion pipeline...
+2026-12-13 04:10:53,502 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:10:53,502 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:10:53,502 - __main__ - INFO - Fetching weather data for Seattle (Attempt 1/4)...
+2026-12-13 04:10:53,603 - __main__ - INFO - Raw weather saved successfully to data/bronze\2026-12-13.json
+2026-12-13 04:10:53,620 - __main__ - INFO - Step succeeded: Fetch Weather into Bronze
+2026-12-13 04:10:53,621 - __main__ - INFO - Starting step: Transform Bronze Silver
+2026-12-13 04:10:53,921 - __main__ - INFO - Loading configuration and latest bronze file...
+2026-12-13 04:10:53,921 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:10:53,921 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:10:53,922 - __main__ - INFO - Using bronze file: C:\Users\leesu\WeatherDataProject\data\bronze\2026-12-13.json
+2026-12-13 04:10:53,922 - __main__ - INFO - Transforming weather data for Seattle with Pandas...
+2026-12-13 04:10:53,926 - __main__ - INFO - Total rows processed: 168
+2026-12-13 04:10:53,926 - __main__ - INFO - Saving to silver layer as CSV...
+2026-12-13 04:10:53,928 - __main__ - INFO - Cleaned data saved to C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv
+2026-12-13 04:10:53,928 - __main__ - INFO - Silver layer updated successfully.
+2026-12-13 04:10:53,972 - __main__ - INFO - Step succeeded: Transform Bronze Silver
+2026-12-13 04:10:53,972 - __main__ - INFO - Starting step: Convert Silver Parquet Gold
+2026-12-13 04:10:54,321 - __main__ - INFO - Step succeeded: Convert Silver Parquet Gold
+2026-12-13 04:10:54,321 - __main__ - INFO - Starting step: Load Silver into SQLite
+2026-12-13 04:10:54,618 - src.config_loader - INFO - Loading configuration from config\config.json
+2026-12-13 04:10:54,619 - src.config_loader - INFO - Configuration loaded successfully
+2026-12-13 04:10:54,619 - __main__ - INFO - Connecting to SQLite database at C:\Users\leesu\WeatherDataProject\database\weather.db...
+2026-12-13 04:10:54,624 - __main__ - INFO - Loading data from C:\Users\leesu\WeatherDataProject\data\silver\clean_2026-12-13.csv into SQLite...
+2026-12-13 04:10:54,636 - __main__ - INFO - Upserted 168 unique rows into 'weather' table.
+2026-12-13 04:10:54,636 - __main__ - INFO - Data quality checks passed: 168 rows, 0 duplicate keys, 0 nulls in ['timestamp', 'temp', 'city'].
+2026-12-13 04:10:54,636 - __main__ - INFO - Last 5 records:
+2026-12-13 04:10:54,637 - __main__ - INFO - ('2026-12-19 23:00:00', 'Seattle', 40.7, 0.0, 13.8, 29.3)
+2026-12-13 04:10:54,637 - __main__ - INFO - ('2026-12-19 22:00:00', 'Seattle', 41.5, 0.0, 15.7, 30.6)
+2026-12-13 04:10:54,637 - __main__ - INFO - ('2026-12-19 21:00:00', 'Seattle', 42.4, 0.0, 17.1, 30.2)
+2026-12-13 04:10:54,637 - __main__ - INFO - ('2026-12-19 20:00:00', 'Seattle', 43.3, 0.0, 17.9, 29.3)
+2026-12-13 04:10:54,637 - __main__ - INFO - ('2026-12-19 19:00:00', 'Seattle', 44.3, 0.016, 18.5, 29.5)
+2026-12-13 04:10:54,637 - __main__ - INFO - SQLite connection closed.
+2026-12-13 04:10:54,679 - __main__ - INFO - Step succeeded: Load Silver into SQLite
+2026-12-13 04:10:54,679 - __main__ - INFO - Pipeline finished successfully in 1.290743 seconds
