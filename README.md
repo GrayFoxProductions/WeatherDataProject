@@ -106,11 +106,6 @@ Each of the three pipeline scripts will include its own logger function and save
 
 
 
-${\color{gold}Red\ text}$
-${\color{silver}\text{Blue text with normal spaces and font}}$
-
-
-
 
 
   
