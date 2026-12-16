@@ -78,7 +78,7 @@ Now that the data has reached the Gold layer as a compressed *Parquet* file, `to
 In command prompt, run `python src/to_parquet.py`.  
 
 ### 7. Logging  
-Logging functionality will ensure that the Weather Data Pipeline maintains its reliability and data quality.  The details within the log in case of an event or failure will provide insights:
+Logging functionality will ensure that the Weather Data Pipeline maintains its reliability and data quality.  The details within the log, in case of an event or failure, will provide insights:
 - Did the pipeline run successfully?
 - How many records(rows) were loaded?
 - Did the API fail to respond?
