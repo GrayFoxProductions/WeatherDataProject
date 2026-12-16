@@ -93,7 +93,7 @@ Each of the three pipeline scripts will include its own logger function and save
 &emsp;&emsp;◦ When this script fails  
 
 
-In the Silver layer step, `transform_weather.py` logs will record:  
+:2nd_place_medal:In the Silver layer step, `transform_weather.py` logs will record:  
 &emsp;&emsp;◦ Which and where the error occurred during the cleaning steps will be logged  
 
 In the Gold layer step (Creating a *.db* file and loading to SQLite), `load_to_sql.py` logs will record:  
