@@ -94,7 +94,7 @@ In the Bronze layer step, `fetch_weather.py` logs will record:
 
 
 In the Silver layer step, 'transform_weather.py` logs will record:  
-&emsp;&emsp;◦ Where and which error occurring during the cleaning steps will be logged
+&emsp;&emsp;◦ Which and where the error occurred during the cleaning steps will be logged
 
 
 
