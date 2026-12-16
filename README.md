@@ -114,13 +114,15 @@ Each of the three pipeline scripts will include its own logger function and save
 In command prompt, run `python src/run_pipeline.py`.
 
 ## Relevant Files
-    A. etl.py = PySpark script executing the ETL process; reads data from S3, transforms data using Spark, &
+    A. fetch_weather.py = PySpark script executing the ETL process; reads data from S3, transforms data using Spark, &
             writes them back to S3
-    B. etl_functions.py = Module containing table creating functions used by etl.py
-    C.
-    D.
-    E.
-    F.
+    B. transform_weather.py = Module containing table creating functions used by etl.py
+    C. load_to_sql.py =
+    D. to_parquet.py = 
+    E. setup_project.py =
+    F. run_pipeline.py = 
+    G. logger.py =
+    H. config_loader.py = 
 ## Project Reference  
 This project was inspired and guided by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
 
