@@ -85,11 +85,12 @@ Logging functionality will ensure that the Weather Data Pipeline maintains its r
 - Is the database empty and why?
 
 Each of the three pipeline scripts will include its own logger function and save a dated log file for every pipeline run in the logs folder.  
+
 `fetch_weather.py` logs will record:  
-&emsp;◦ When the jobs starts  
-&emsp;◦ When the API connection occurs  
-&emsp;◦ When this script complete and succeeds  
-&emsp;◦ When this script fails  
+&emsp;&emsp;◦ When the jobs starts  
+&emsp;&emsp;◦ When the API connection occurs  
+&emsp;&emsp;◦ When this script complete and succeeds  
+&emsp;&emsp;◦ When this script fails  
 
 
 
