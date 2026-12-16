@@ -123,6 +123,7 @@ In command prompt, run `python src/run_pipeline.py`.
     F. run_pipeline.py = 
     G. logger.py =
     H. config_loader.py = 
+    I. config.json = 
 ## Project Reference  
 This project was inspired and guided by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
 
