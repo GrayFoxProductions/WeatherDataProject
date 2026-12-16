@@ -86,8 +86,8 @@ Logging functionality will ensure that the Weather Data Pipeline maintains its r
 
 Each of the three pipeline scripts will include its own logger function and save a dated log file for every pipeline run in the logs folder.  
 1) `fetch_weather.py`
-◦ Test
-◦ test2
+&emsp;◦ Test
+&emsp;◦ test2
 
 
   
