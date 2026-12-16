@@ -85,7 +85,7 @@ Logging functionality will ensure that the Weather Data Pipeline maintains its r
 - Is the database empty and why?
 
 Each of the three pipeline scripts will include its own logger function and save a dated log file for every pipeline run in the logs folder.  
-1) `fetch_weather.py`
+`fetch_weather.py`  
 &emsp;◦ Test
 &emsp;◦ test2
 
