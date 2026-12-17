@@ -105,7 +105,7 @@ Each of the three pipeline scripts will include its own logger function and save
 &emsp;&emsp;◦ Any errors in the loading process  
 
 ### 8. Full Pipeline Runner  
-The benefit of a Medallion Architecture is the compartmentalization of each step.  However, if the pipeline needs to be fully ran, a single script can be used to call on every step of the pipeline.  
+The benefit of a Medallion Architecture is the compartmentalization of each step.  However, a single script can be used to run the full pipeline.  
 `run_pipeline.py` executes each step sequentially producing the output files of **Bronze** → **Silver** → **Gold** layers.  
 
 
