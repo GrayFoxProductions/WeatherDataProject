@@ -121,11 +121,11 @@ Within `config.json`, change the city name + latitude/longitude to update the we
 
 
 ## Relevant Files
-    A. fetch_weather.py = 
-    B. transform_weather.py = 
-    C. load_to_sql.py =
-    D. to_parquet.py = 
-    E. setup_project.py =
+    A. fetch_weather.py = Python script that achieves the Bronze layer step
+    B. transform_weather.py = Python script that achieves the Silver layer step
+    C. to_parquet.py = Python script that achieves the Gold layer step
+    D. load_to_sql.py = Python script that uses the parquet file and loads it into a SQL database table
+    E. setup_project.py = Script that can be run to automatically create the core project folders on the local machine
     F. run_pipeline.py = 
     G. logger.py =
     H. config_loader.py = 
