@@ -113,29 +113,6 @@ In command prompt, run `python src/run_pipeline.py`.
 ### 9. Config Files
 The city location can be changed as well as additional weather data can be added to the database.  `config.json` contains parameters to update folder location/names as well.
 
-{
-  "city": "Seattle",
-  "weather_api": {
-    "base_url": "https://api.open-meteo.com/v1/forecast",
-    "latitude": 47.6062,
-    "longitude": -122.3321,
-    "hourly_parameters": [
-      "temperature_2m",
-      "precipitation",
-      "wind_speed_10m",
-      "wind_gusts_10m"
-    ],
-    "timeout_seconds": 10
-  },
-  "paths": {
-    "bronze_dir": "data/bronze",
-    "silver_dir": "data/silver",
-    "gold_dir": "data/gold",
-    "archive_dir": "data/archive",
-    "database_path": "database/weather.db",
-    "log_dir": "logs"
-  }
-}
 
 
 
