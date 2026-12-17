@@ -19,7 +19,7 @@
 
 ### 2. Project Setup + Folder Structure
 
-The core project folders on the local machine will be as follows:
+&emsp;The core project folders on the local machine will be as follows:
 
 WeatherDataProject  
  ┣ config  
