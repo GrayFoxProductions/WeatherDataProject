@@ -116,7 +116,7 @@ The city location can be changed as well as additional weather data can be added
   <em>Figure 3. Config Parameters</em><br>
   <img src="configimage.png">
 </p>  
-Update the city name + latitude/longitude to update the weather data location.  To add/remove weather api columns, enter in the weather variable name in the hourly variable list. After selecting Hourly Weather Variables from the Open-Meteo's webpage, a new API URL is provided listing the exact column name.
+After opening the `config.json`, change the city name + latitude/longitude to update the weather data location.  To add/remove weather api columns, enter in the weather variable name in the hourly variable list. After selecting Hourly Weather Variables from the Open-Meteo's webpage, a new API URL is provided listing the exact column name.
 
 
 ## Relevant Files
