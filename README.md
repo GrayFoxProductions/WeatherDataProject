@@ -117,7 +117,7 @@ In command prompt, run `python src/run_pipeline.py`.
   <img src="configimage.png">
 </p>  
 
-Within `config.json`, change the city name + latitude/longitude to update the weather data location.  To add/remove weather api columns, enter in the weather variable name in the hourly variable list. After selecting Hourly Weather Variables from the Open-Meteo's webpage, a new API URL is provided listing the exact column name.
+Within `config.json`, change the city name + latitude/longitude to update the weather data location.  To add/remove weather api columns, enter in the weather variable name in the hourly variable list. After selecting Hourly Weather Variables from the Open-Meteo's webpage, a new API URL is provided listing the exact column name of the newly selected variables.
 
 
 ## Relevant Files
