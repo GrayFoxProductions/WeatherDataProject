@@ -35,7 +35,7 @@ In command prompt, type `git clone https://github.com/GrayFoxProductions/Weather
 
 
 ### 3. Bronze: Calling the Weather API + Error Handling  
-First step in the Bronze layer is to extract raw data from the source API.  The script *fetch_weather.py* will connect to the API, handle any errors, parse *JSON*, and save the raw *JSON* file to the Bronze folder.  
+&emsp;First step in the Bronze layer is to extract raw data from the source API.  The script *fetch_weather.py* will connect to the API, handle any errors, parse *JSON*, and save the raw *JSON* file to the Bronze folder.  
 
 #### <ins>Code content & function</ins>
 - `requests.get()` = Python method for calling API's
@@ -46,7 +46,7 @@ First step in the Bronze layer is to extract raw data from the source API.  The 
    
 To execute this step, run `python src/fetch_weather.py` in command prompt.
 ### 4. Silver: Data Cleaning + Transformations  
-The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
+&emsp;The second step; Silver layer will transform the raw *JSON* data into a cleaned *CSV* table.
 
 <p align="center">
   <em>Figure 1. Temperature Table Schema Layout</em><br>
@@ -63,13 +63,13 @@ The second step; Silver layer will transform the raw *JSON* data into a cleaned 
 
 In command prompt, run `python src/transform_weather.py` to execute this step.
 ### 5. Gold: Converting *CSV* to Parquet  
-The third layer; Gold, results in the data becoming efficient, compressed, columnar, analytics-ready, and compatible to big data systems (PySpark, etc).  In this step, `to_parquet.py` script will convert the *CSV* file into *Parquet* format and save it into the Gold folder.  
+&emsp;The third layer; Gold, results in the data becoming efficient, compressed, columnar, analytics-ready, and compatible to big data systems (PySpark, etc).  In this step, `to_parquet.py` script will convert the *CSV* file into *Parquet* format and save it into the Gold folder.  
 #### <ins>Code content & function</ins>  
 - To *Parquet* = `to_parquet` to convert *CSV* to *Parquet*
   
 In command prompt, run `python src/load_to_sql.py`.  
 ### 6. Loading Data into a SQL Database  
-Now that the data has reached the Gold layer as a compressed *Parquet* file, `to_parquet.py` script will now create a weather table and insert the data.  The end result will be a *.db* file saved in the database folder.  Queries can be ran by opening the *.db* file in **SQLite**.
+&emsp;Now that the data has reached the Gold layer as a compressed *Parquet* file, `to_parquet.py` script will now create a weather table and insert the data.  The end result will be a *.db* file saved in the database folder.  Queries can be ran by opening the *.db* file in **SQLite**.
 <p align="center">
   <em>Figure 2. Temperature Database</em><br>
   <img src="schema2.png">
@@ -78,7 +78,7 @@ Now that the data has reached the Gold layer as a compressed *Parquet* file, `to
 In command prompt, run `python src/to_parquet.py`.  
 
 ### 7. Logging  
-Logging functionality will ensure that the Weather Data Pipeline maintains its reliability and data quality.  The details within the log, in case of an event or failure, will provide insights:
+&emsp;Logging functionality will ensure that the Weather Data Pipeline maintains its reliability and data quality.  The details within the log, in case of an event or failure, will provide insights:
 - Did the pipeline run successfully?
 - How many records(rows) were loaded?
 - Did the API fail to respond?
@@ -105,13 +105,13 @@ Each of the three pipeline scripts will include its own logger function and save
 &emsp;&emsp;◦ Any errors in the loading process  
 
 ### 8. Full Pipeline Runner  
-The benefit of a Medallion Architecture is the compartmentalization of each step.  However, a single script can be used to run the full pipeline.  
+&emsp;The benefit of a Medallion Architecture is the compartmentalization of each step.  However, a single script can be used to run the full pipeline.  
 `run_pipeline.py` executes each step sequentially producing the output files of **Bronze** → **Silver** → **Gold** layers.  
 
 
 In command prompt, run `python src/run_pipeline.py`.
 ### 9. Config Files
-The city location can be changed as well as additional weather data can be added to the database. Additionally, `config.json` contains parameters to update folder location/names.  
+&emsp;The city location can be changed as well as additional weather data can be added to the database. Additionally, `config.json` contains parameters to update folder location/names.  
 <p align="center">
   <em>Figure 3. Config Parameters</em><br>
   <img src="configimage.png">
