@@ -129,7 +129,7 @@ Within `config.json`, change the city name + latitude/longitude to update the we
     F. run_pipeline.py = Python script that runs the full pipeline
     G. logger.py = Contains the logger module called by other scripts to enable the logging function
     H. config_loader.py = Contains the config module called by other scripts to enable the config function
-    I. config.json = JSON file containing pipeline parameters that can be updated
+    I. config.json = JSON file containing pipeline parameters that can be edited
 ## Project Reference  
 This project was inspired and guided by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
 
