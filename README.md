@@ -126,10 +126,10 @@ Within `config.json`, change the city name + latitude/longitude to update the we
     C. to_parquet.py = Python script that achieves the Gold layer step
     D. load_to_sql.py = Python script that uses the parquet file and loads it into a SQL database table
     E. setup_project.py = Script that can be run to automatically create the core project folders on the local machine
-    F. run_pipeline.py = 
-    G. logger.py =
-    H. config_loader.py = 
-    I. config.json = 
+    F. run_pipeline.py = Python script that runs the full pipeline
+    G. logger.py = Contains the logger module called by other scripts to enable the logging function
+    H. config_loader.py = Contains the config module called by other scripts to enable the config function
+    I. config.json = JSON file containing pipeline parameters that can be updated
 ## Project Reference  
 This project was inspired and guided by [Hadil Hagar, Medium Blog: Real World Weather Data Pipeline](https://medium.com/@hagar101/learn-data-engineering-by-building-a-real-project-a-complete-weather-pipeline-python-sqlite-2e259bb736d2)
 
